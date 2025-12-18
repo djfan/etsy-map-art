@@ -1,0 +1,11 @@
+flask
+flask-cors
+requests
+svgwrite
+osmium
+shapely
+pyproj
+Pillow
+svglib
+reportlab
+cairosvg
